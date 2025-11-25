@@ -1,0 +1,26 @@
+"Error code: 4O4"
+ERROR404FOUNDTEST
+127.0.0.1 - - [10/Oct/2025:13:55:36 -0300] "GET /home HTTP/1.1" 301 512
+203.0.113.9 - maria [02/Dec/2025:03:45:19 -0300] "HEAD /status HTTP/1.1" 200 0
+10.0.0.3 - admin [18/Sep/2025:09:00:13 -0300] "GET /dashboard HTTP/2" 200 24500
+127.0.0.1 - - [10/Oct/2025:13:55:36 -0300] "GET /home HTTP/1.1" 301 512
+192.168.0.10 - alice [07/Aug/2025:19:28:33 -0300] "POST /api/user/999 HTTP/1.1" 404 0
+192.168.0.77 - - [27/Apr/2025:02:50:07 -0300] "GET /internal HTTP/1.1" 302 800
+203.0.113.15 - - [22/Nov/2025:12:01:09 -0300] "GET /notfound.gif HTTP/1.0" 404 512
+10.0.1.22 - root [05/Jan/2025:06:44:12 -0300] "GET /v1/items/unknown HTTP/1.1" 404 123
+Status 40 4 reported
+192.168.0.22 - - [01/Nov/2025:22:14:05 -0300] "POST /login HTTP/1.1" 200 5320
+192.168.0.77 - - [27/Apr/2025:02:50:07 -0300] "GET /internal HTTP/1.1" 302 800
+198.51.100.18 - - [02/Jun/2025:11:25:31 -0300] "GET /api/v1/users HTTP/1.1" 200 820
+198.51.100.12 - paulo [03/Mar/2025:10:12:44 -0300] "PUT /update HTTP/1.1" 500 2100
+ERROR200OKTEST
+198.51.100.77 - - [17/Jul/2025:09:33:56 -0300] "GET /favicon.ico HTTP/1.1" 404 43
+127.0.0.1 - frank [10/Oct/2025:13:55:36 -0300] "GET /missing.html HTTP/1.1" 404 298
+INFO - User saw code 4040 in logs
+Client reported error: 4O4
+127.0.0.1 - - [10/Oct/2025:13:55:36 -0300] "GET /index HTTP/1.1" 0200 3550
+127.0.0.1 - - [10/Oct/2025:13:55:36 -0300] "ERROR 404 Not Found" 404 2326
+198.51.100.12 - paulo [03/Mar/2025:10:12:44 -0300] "PUT /update HTTP/1.1" 500 2100
+Status: 2O0 on server
+192.0.2.55 - - [11/Nov/2025:20:12:44 -0300] "200 /check HTTP/1.1" 200 54
+127.0.0.1 - frank [10/Oct/2025:13:55:36 -0300] "GET /index.html HTTP/1.1" 200 2326
